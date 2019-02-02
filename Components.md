@@ -18,6 +18,6 @@ class My_Component {
 }
 ```
 
-Now that component is available anywhere you create a `new \MyCompanyNameSpace\My_Component\My_Component()` and `components/class-my-component.php` is autoloaded automatically.
+Now that component is available anywhere you create a `new \MyCompanyNameSpace\My_Component\My_Component()` and `components/class-my-component.php` is [autoloaded automatically](https://github.com/aubreypwd/wpkickstart/wiki/Autoloading).
 
 Note, since your component has it's own folder, it can have it's own Javascript, CSS, libraries, and even other classes.
