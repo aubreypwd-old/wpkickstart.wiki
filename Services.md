@@ -1,10 +1,8 @@
-Services are essentially "conduct" operations and can be explained as a feature of your plugin.
-
-Imagine you have a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) that you use over and over project to project. Your service might use that component to do something, or use many components to do something.
+A service is meant to be a _unique_ feature of your plugin. But is _not_ a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) but will use components to do what it needs.
 
 ## Creating a Service
 
-Just make a folder in `services/` like `my-service` and add a `class-my-service.php` that looks like:
+Just make a folder in `services/` like `services/my-service` and add a `class-my-service.php` ([see autoloading](https://github.com/aubreypwd/wpkickstart/wiki/Autoloading)) that looks like:
 
 ```php
 <?php
@@ -31,6 +29,6 @@ $this->my_service = new Service\Example_Service();
 
 This will attach the service to your `app()` and you can access it with `app()->my_service` from other services loaded this same way. All your services can talk to each other this way and it's not wrong to build dependencies between your services this way but it is suggested to keep dependencies to a minimum.
  
-Note that your service's class file will be autoloaded and will now have it's `run` and `hooks` methods run automatically at the right time too.
+Note that your service's [class file will be autoloaded](https://github.com/aubreypwd/wpkickstart/wiki/Autoloading) and will now have it's `run` and `hooks` methods run automatically.
 
-A service is also a group of things, meaning a service folder might have a few classes, Javascript, and CSS that can move project to project if needed.
+A service is also a group of things, meaning a service folder might have a few classes, Javascript, and CSS.
