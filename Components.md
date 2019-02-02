@@ -6,9 +6,9 @@ Note that the `cli` component is used by the [replace-cli](https://github.com/au
 
 # Creating a Component
 
-All components start off with a folder in the `components/` directory, e.g. `my-component/`. You then create a `my-component/class-my-component.php` file that has a class in it like:
+All components start off with a folder in the `components/` directory, e.g. `my-component/`. You then create a `class-{my-component}.php` ([see autoloading](https://github.com/aubreypwd/wpkickstart/wiki/Autoloading)) file that has a class in it like:
 
-```
+```php
 <?php
 
 namespace MyCompanyNameSpace\My_Component;
