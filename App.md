@@ -40,7 +40,7 @@ class Service_Two {
 }
 ```
 
-And you attach them in `attache_services` like so:
+And you attach them in `attach_services` method of `app/class-app.php` like so:
 
 ```php
 $service_one = new Service\Service_One();
