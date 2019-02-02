@@ -22,7 +22,7 @@ class Service_One {
 }
 ```
 
-```
+```php
 <?php
 
 namespace CompanyNamespace\ProjectNamespace\Service;
