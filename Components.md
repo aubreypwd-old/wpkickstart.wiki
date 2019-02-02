@@ -1,10 +1,10 @@
-A component is essentially a package that is used by a [Services](/services/README.md). Components are small tools meant to be move/copied/installed from one wpkickstart framework to another.
+A component is essentially a package that is used by a [Services](https://github.com/aubreypwd/wpkickstart/wiki/Services). Components are small tools meant to be move/copied/installed from one wpkickstart framework to another.
 
-In the [example service](/services/example-service) you can see it uses a component. Likewise in our own [replace-cli](/services/replace-cli) service you can see it uses a few components itself.
+In the [example service](http://github.com/aubreypwd/wpkickstart/services/example-service) you can see it uses a component. Likewise in our own [replace-cli](http://github.com/aubreypwd/wpkickstart/services/replace-cli) service you can see it uses a few components itself.
 
 ## How to load a component
 
-Unlike [services](/services/README.md), components are meant to be loaded in any service. Let's say you have a service like:
+Unlike [services](https://github.com/aubreypwd/wpkickstart/wiki/Services), components are meant to be loaded in any service. Let's say you have a service like:
 
 ```php
 <?php
@@ -45,6 +45,6 @@ Notice the namespace is not `YourCompanyName\YourProjectName` but could be a com
 
 Your component may just be a single class, or it could be a group of classes, Javascript, CSS, etc. 
 
-You can even call this component in another [service](/services/README.md) via `app()->my_service->my_component`.
+You can even call this component in another [service](https://github.com/aubreypwd/wpkickstart/wiki/Services) via `app()->my_service->my_component`.
 
 The idea behind components are incredibly mobile groups of classes, javascript, css, etc _as a tool_ that can move around project to project. Components are grouped into folders because they, themselves, may also have their own `js` and `css` and dependencies that all move around with the component.
