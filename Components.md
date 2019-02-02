@@ -29,7 +29,9 @@ class My_Service {
 }
 ```
 
-This service is auto loading e.g. `components/my-component/class-my-component.php` as a new instance, which may look like:
+## Creating a service
+
+This service is auto loading e.g. a file at `components/my-component/class-my-component.php` as a new instance, which may look like:
 
 ```php
 <?php
