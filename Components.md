@@ -1,52 +1,23 @@
-A component is essentially a package that is used by a [Services](https://github.com/aubreypwd/wpkickstart/wiki/Services). Components are small tools meant to be move/copied/installed from one wpkickstart framework to another.
+# What is a Component?
 
-In the [example service](http://github.com/aubreypwd/wpkickstart/services/example-service) you can see it uses a component. Likewise in our own [replace-cli](http://github.com/aubreypwd/wpkickstart/services/replace-cli) service you can see it uses a few components itself.
+A component is not a feature of your project but _is_ a tool that your feature uses. In fact it may be a tool that many features on many plugins use over and over such as our [cli](https://github.com/aubreypwd/wpkickstart/components/cli/class-cli.php) component which I've personally used in many projects where we build a CLI command.
 
-## How to load a component
+Note that the `cli` component is used by the [replace-cli](https://github.com/aubreypwd/wpkickstart/blob/release-2.0.0/services/replace-cli/class-replace-cli.php) [service](https://github.com/aubreypwd/wpkickstart/wiki/Services) as are many of the other components.
 
-Unlike [services](https://github.com/aubreypwd/wpkickstart/wiki/Services), components are meant to be loaded in any service. Let's say you have a service like:
+# Creating a Component
 
-```php
+All components start off with a folder in the `components/` directory, e.g. `my-component/`. You then create a `my-component/class-my-component.php` file that has a class in it like:
+
+```
 <?php
 
-namespace YourCompanyName\YourProjectName\Service;
+namespace MyCompanyNameSpace\My_Component;
 
-class My_Service {
-
-    public $my_compnent;
-
-    public function __construct() {
-        $this->my_component = new \AnotherCompanyName\My_Component\My_Class();
-    }
-
-    public function hooks() {
-
-    }
-
-    public function run() {
-
-    }
+class My_Component {
+	// Stuff you component does.
 }
 ```
 
-## Creating a service
+Now that component is available anywhere you create a `new \MyCompanyNameSpace\My_Component\My_Component()` and `components/class-my-component.php` is autoloaded automatically.
 
-This service is auto loading e.g. a file at `components/my-component/class-my-component.php` as a new instance, which may look like:
-
-```php
-<?php
-
-namespace AnotherCompanyName\My_Component
-
-class My_Class {
-
-}
-```
-
-Notice the namespace is not `YourCompanyName\YourProjectName` but could be a component from another company or project. The namespace here should not be the same as your project, that way the component can move from project to project and be reused.
-
-Your component may just be a single class, or it could be a group of classes, Javascript, CSS, etc. 
-
-You can even call this component in another [service](https://github.com/aubreypwd/wpkickstart/wiki/Services) via `app()->my_service->my_component`.
-
-The idea behind components are incredibly mobile groups of classes, javascript, css, etc _as a tool_ that can move around project to project. Components are grouped into folders because they, themselves, may also have their own `js` and `css` and dependencies that all move around with the component.
+Note, since your component has it's own folder, it can have it's own Javascript, CSS, libraries, and even other classes.
