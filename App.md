@@ -6,36 +6,55 @@ It also supplies a slew of useful tools that are commonly used throughout most p
 
 ## Accessing `App` via `app()`
 
-`$app` is a static variable placed inside of the `app()` function. In some instances accessing `app()` to early does not allow things to get setup properly. To fix this you can take `$app` out of the `app()` scope and access it like so:
+Let's say you have two services:
 
 ```php
-$my_prefix_app = null;
-function app() {
-	
+<?php
 
-	if ( null === $app ) {
+namespace CompanyNamespace\ProjectNamespace\Service;
 
-		// Create the app and go!
-		$my_prefix_app = new App( __FILE__ );
+use function \CompanyNamespace\ProjectNamespace\app;
 
-		// Attach our other classes.
-		$my_prefix_app->attach();
+class Service_One {
+	public function get_content() {
+		return 'text';
+	}
+}
+```
 
-		// Run any hooks.
-		$my_prefix_app->hooks();
+```
+<?php
+
+namespace CompanyNamespace\ProjectNamespace\Service;
+
+use function \CompanyNamespace\ProjectNamespace\app;
+
+class Service_Two {
+	public function hooks() {
+		add_filter( 'the_content', [ $this, 'replace' ] );
 	}
 
-	return $my_prefix_app;
+	public function replace( $content ) {
+		return app()->service_one->get_content();
+	}
 }
 ```
 
-Notice how `$app` now became `$my_prefix_app` which you can now bring into functions like so:
+And you attach them in `attache_services` like so:
 
 ```php
-function my_prefix_function() {
-	global $my_prefix_app;
-	$my_prefix_app->version();
-}
+$service_one = new Service\Service_One();
+$service_two = new Service\Service_Two();
 ```
 
-In most cases this is not necessary, but, again, in some cases you may want to use this method.
+As you can see in `Service_Two` it is actually calling something from `Service_Two` via:
+
+```
+app()->service_one->get_content()
+```
+
+As long as the class is public, you can do this. This helps out a lot when another service has maybe done it's job and the second service wants to get data from the first one and vice versa. 
+
+### Components don't use `app()`
+
+Components, as a rule, should _not_ use `app()` to talk to other services, _thought you can_. This is because now your component will have a dependency on a Service that will have to move around with it, which is undesired when you want to use a component in a totally different feature. The developer using your component would have to remove that dependency manually.
