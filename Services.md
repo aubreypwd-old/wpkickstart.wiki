@@ -1,6 +1,6 @@
 Services are essentially "conduct" operations and can be explained as a feature of your plugin.
 
-Imagine you have a [component](/components/README.md) that you use over and over project to project. Your service might use that component to do something, or use many components to do something.
+Imagine you have a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) that you use over and over project to project. Your service might use that component to do something, or use many components to do something.
 
 ## Creating a Service
 
@@ -23,7 +23,7 @@ class My_Service {
 }
 ```
 
-Now go find [class-app.php](/app/class-app.php) and find `attach_services` method and add e.g. the following:
+Now go find [class-app.php](http://github.com/aubreypwd/wpkickstart/app/class-app.php) and find `attach_services` method and add e.g. the following:
 
 ```php
 $this->my_service = new Service\Example_Service();
