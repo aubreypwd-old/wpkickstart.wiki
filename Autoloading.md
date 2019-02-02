@@ -1,7 +1,9 @@
 The [`App`'s](https://github.com/aubreypwd/wpkickstart/app/class-app.php) autoloader takes in a class name like:
 
-`new My_Class_Name()` and converts it to e.g. `my-class-name` and looks for a file named `class-my-class-name.php` in `app/my-class-name/`, `components/my-class-name/`, and `services/my-class-name/` folders.
+`new My_Class_Name()` and converts it to e.g. `my-class-name` and looks for a file named `class-{my-class-name}.php` in `app/`, `components/`, and `services/` folders. Note that the file name must be `class-{my-class-name}.php` to be autoloaded.
 
-So, if you have a file in `components/my-class-name/my-class-name.php` the above `new My_Class()` will find it there. Or if you have a file in `services/my-class-name/my-class-name.php` and you create a `new Service\My_Class()` it will autoload that file.
+It is suggested that you _also_ place component or service classes in a folder named with the same conversion, e.g. `services/{my-class-name}/class-{my-class-name}.php` for easy finding/navigation. But, as you will see, our recursive autoloader will still find it no matter what you name it.
 
-The key to autoloading it to put a class e.g. `class-my-class-name.php` in a folder calleed `class-name/` somewhere in the above folders and it will find it.
+## Recursive autoloading
+
+Let's say you have your `class-my-class-name.php` file in `components/my-component/class-my-class-name.php` a new recursive autoloading feature in `2.0.0` will still find it as if it fails to find it in a `app|components|service/my-class-name/` folder as it will recursively search for it.
