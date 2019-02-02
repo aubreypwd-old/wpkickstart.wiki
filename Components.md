@@ -1,6 +1,6 @@
 # What is a Component?
 
-A component is not a feature of your project but _is_ a tool that your feature uses. In fact it may be a tool that many features on many plugins use over and over such as our [cli](https://github.com/aubreypwd/wpkickstart/components/cli/class-cli.php) component which I've personally used in many projects where we build a CLI command.
+A component is _not_ a feature of your project but _is_ a tool that your feature uses. In fact it may be a tool that many features on many plugins use over and over such as our [cli](https://github.com/aubreypwd/wpkickstart/components/cli/class-cli.php) component which I've personally used in many projects where we build a CLI command.
 
 Note that the `cli` component is used by the [replace-cli](https://github.com/aubreypwd/wpkickstart/blob/release-2.0.0/services/replace-cli/class-replace-cli.php) [service](https://github.com/aubreypwd/wpkickstart/wiki/Services) as are many of the other components.
 
