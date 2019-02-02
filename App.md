@@ -4,7 +4,7 @@ The `App` class or `app()` function are loaded as a _shell_ around your services
 
 It also supplies a slew of useful tools that are commonly used throughout most plugins. It's created automatically in the base plugin file, you can see what it does there.
 
-## Accessing `App`
+## Accessing `App` via `app()`
 
 `$app` is a static variable placed inside of the `app()` function. In some instances accessing `app()` to early does not allow things to get setup properly. To fix this you can take `$app` out of the `app()` scope and access it like so:
 
