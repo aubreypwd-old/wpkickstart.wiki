@@ -1,1 +1,1 @@
-**wpkickstart** is made by [Aubrey Portwood](http://github.com/aubreypwd) with love.
+**wpkickstart** is made with ♥ by [Aubrey Portwood](http://github.com/aubreypwd).
