@@ -1,7 +1,7 @@
 First you'll want to install wpkickstart using `wp`:
 
 ```bash
-wp plugin install <url to .zip in release>`
+wp plugin install <url to .zip in release>
 ```
 
 Next, you'll want to activate the plugin:
