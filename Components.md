@@ -39,6 +39,8 @@ class My_Service {
     public $my_component;
 
     public function __construct() {
+
+        // Note that the full namespace is used since components are not namespaced with your project (intentionally) for mobility.
         $this->my_component = new \MyCompanyNameSpace\My_Component\My_Component();
     }
 
