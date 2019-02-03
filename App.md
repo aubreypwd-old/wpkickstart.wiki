@@ -65,7 +65,7 @@ app()->service_one->the_text();
 
 As long as the class is public, you can do this. This helps out a lot when another service has maybe done it's job and the second service wants to get data from the first one and vice versa. 
 
-### Components don't use `app()`
+### Components _shouldn't_ use `app()`
 
 Components, as a rule, should _not_ use `app()` to talk to other services, _thought you can_. This is because now your component will have a dependency on a Service that will have to move around with it, which is undesired when you want to use a component in a totally different feature. The developer using your component would have to remove that dependency manually.
 
