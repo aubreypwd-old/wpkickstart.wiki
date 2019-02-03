@@ -19,7 +19,8 @@ wp kickstart build
   --author="Martha Stewart" 
   --name="Cooking with Snoop Dogg" 
   --company="Martha Stewart LLC" 
-  --website="http://martha.com" --description="Cooking for shizzle."
+  --website="http://martha.com" 
+  --description="Cooking for shizzle."
 ```
 _________________
 
