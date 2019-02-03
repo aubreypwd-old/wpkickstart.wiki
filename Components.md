@@ -14,7 +14,9 @@ All components start off with a folder in the `components/` directory, e.g. `my-
 namespace MyCompanyNameSpace\My_Component;
 
 class My_Component {
-	// Stuff you component does.
+	public function get_value() {
+		return 'My Value';
+	}
 }
 ```
 
@@ -33,7 +35,8 @@ namespace YourCompanyName\YourPluginName;
 
 class My_Service {
 
-    private $my_component;
+    // Not it's public for the example below for access.
+    public $my_component;
 
     public function __construct() {
         $this->my_component = new \MyCompanyNameSpace\My_Component\My_Component();
@@ -45,6 +48,31 @@ class My_Service {
 
     public function run() {
         ...
+    }
+}
+```
+
+Accessing a component from another service:
+
+```php
+<?php
+
+namespace YourCompanyName\YourPluginName;
+
+class My_Other_Service {
+
+    private $my_component;
+
+    public function __construct() {
+        ...
+    }
+
+    public function hooks() {
+        ...
+    }
+
+    public function run() {
+        $value = app()->my_service->my_component->get_value();
     }
 }
 ```
