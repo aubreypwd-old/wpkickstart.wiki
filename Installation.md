@@ -1,13 +1,7 @@
 First you'll want to install wpkickstart using `wp`:
 
 ```bash
-wp plugin install "https://github.com/aubreypwd/wpkickstart/releases/download/2.0.0/wpkickstart.zip"
-```
-
-Next, you'll want to activate the plugin:
-
-```bash
-wp plugin activate wpkickstart
+wp plugin install "https://github.com/aubreypwd/wpkickstart/releases/download/2.0.0/wpkickstart.zip" --activate
 ```
 
 Lastly, you'll want to run:
