@@ -1,4 +1,4 @@
-## Why
+# Why
 
 wpkickstart was created out of my own personal problems using [https://github.com/WebDevStudios/generator-plugin-wp](WebDevStudios/generator-plugin-wp). 
 
