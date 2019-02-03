@@ -32,4 +32,4 @@ ________
 
 # Local by Flywheel Users
 
-Just do everything _after_ you SSH into your site's container by right-clicking on the site name and choosing "Open Site SSH".
+Just do everything _after_ you SSH into your site's container by right-clicking on the site name and choosing "Open Site SSH". I also suggest you run `wp cli update`.
