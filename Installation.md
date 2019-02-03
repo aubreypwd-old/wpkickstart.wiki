@@ -15,7 +15,11 @@ This will prompt you for some information, and once supplied, will re-build wpki
 ___________
 
 ```bash
-wp kickstart build --author="Martha Stewart" --name="Cooking with Snoop Dogg" --company="Martha Stewart LLC" --website="http://martha.com" --description="Cooking for shizzle."
+wp kickstart build 
+  --author="Martha Stewart" 
+  --name="Cooking with Snoop Dogg" 
+  --company="Martha Stewart LLC" 
+  --website="http://martha.com" --description="Cooking for shizzle."
 ```
 _________________
 
