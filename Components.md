@@ -61,8 +61,6 @@ namespace YourCompanyName\YourPluginName;
 
 class My_Other_Service {
 
-    private $my_component;
-
     public function __construct() {
         ...
     }
