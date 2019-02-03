@@ -27,4 +27,4 @@ $this->my_service = new Example_Service();
 
 This will attach the service to your `app()` and you can access it with `app()->my_service` from other services loaded this same way. All your services can talk to each other this way and it's not wrong to build dependencies between your services this way but it is suggested to keep dependencies to a minimum.
  
-Note that your service's [class file will be autoloaded](https://github.com/aubreypwd/wpkickstart/wiki/Autoloading) and will now have it's `run` and `hooks` methods run automatically if the contain these methods.
+Note that your service's [class file will be autoloaded](https://github.com/aubreypwd/wpkickstart/wiki/Autoloading) and will now have it's `run`, `hooks`, and `deactivate_plugin` methods run automatically if the contain these methods.
