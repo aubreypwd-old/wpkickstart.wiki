@@ -32,7 +32,7 @@ I often found myself (and others) rarely using the generators. Maybe to get a fr
 
 I wanted to actually _build_ my code and found when I did that I ended up with higher quality code than the generator gave me. It made lots of assumptions that, if you didn't catch it, could end you up with e.g. a security hole, like leaving a CPT public, etc.
 
-wpkickstart simply gives you a good place to _start_ building a plugin with tools and code that you don't have to write. But it also doesn't do anything else. You decide _how_ you want to build something, this _isn't a generator_ all it does it offer up an easy framework to work in so you don't have to do that over and over. 
+wpkickstart simply gives you a good place to _start_ building a plugin with tools and code that you don't have to write to _start_ a plugin. But it doesn't do anything else. You get to write the code to build something, but you don't have to build the framework. **wpkickstart _isn't a generator_** all it does it offer up an easy framework to work in so you don't have to do basic plugin stuff over and over.
 
 If you want generated code, go reuse a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) if you need to, that's as close to a generator as we're ever going to get.
 
