@@ -56,6 +56,8 @@ Though I built this with a style for organization in mind, just so that is anoth
 
 ### Always adhere to WP Coding Standards
 
+Some things you might see in wpkickstart are classnames use underscores e.g. `My_Class_Name` and, likewise, package names and namespacing follows suite. This is because WP Coding standards require this style vs `MyClassName`. We will always adhere to WordPress coding standards.
+
 ### Be modern, but support the novice
 
 I had attempted to re-work wpkickstart to be organized using modern OOP structures. But, I found that early 2013 me (the novice) probably could not have used it if it were. The one thing I _did_ like about the plugin generator was that it had a low barrier to entry and so wpkickstart is organized in a way that has a low barrier to entry (liberal), but also keeps in mind more modern OOP structures (modern). wpkickstart actually leans a bit more on the liberal side as anyone who wants to code in this framework, should be able to easily.
