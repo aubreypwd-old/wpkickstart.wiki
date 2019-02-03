@@ -52,7 +52,7 @@ class My_Service {
 }
 ```
 
-Accessing a component from another service:
+## Accessing a component from another service using `app()`:
 
 ```php
 <?php
