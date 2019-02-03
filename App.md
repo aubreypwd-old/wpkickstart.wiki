@@ -4,7 +4,7 @@ The `App` class or `app()` function are loaded as a _shell_ around your services
 
 It also supplies a slew of useful tools that are commonly used throughout most plugins. It's created automatically in the base plugin file, you can see what it does there.
 
-## `app()` usage
+## `app()` usage example
 
 Let's say you have two services:
 
@@ -17,7 +17,7 @@ use function \CompanyNamespace\ProjectNamespace\app;
 
 class Service_One {
 	public function get_content() {
-		return 'text';
+		return app()->service_two->the_text();
 	}
 }
 ```
@@ -37,6 +37,10 @@ class Service_Two {
 	public function replace( $content ) {
 		return app()->service_one->get_content();
 	}
+
+	public function the_text() {
+		return 'The content';
+	}
 }
 ```
 
@@ -47,10 +51,16 @@ $service_one = new Service\Service_One();
 $service_two = new Service\Service_Two();
 ```
 
-As you can see in `Service_Two` it is actually calling something from `Service_Two` via:
+As you can see in `Service_Two` it is actually calling something from `Service_One` via:
 
+```php
+app()->service_two->get_content();
 ```
-app()->service_one->get_content()
+
+and it's calling `Service_Two` via:
+
+```php
+app()->service_one->the_text();
 ```
 
 As long as the class is public, you can do this. This helps out a lot when another service has maybe done it's job and the second service wants to get data from the first one and vice versa. 
