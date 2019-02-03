@@ -24,12 +24,16 @@ Note, since your component has it's own folder, it can have it's own Javascript,
 
 # Using a component
 
+The below service attaches a component to itself for use.
+
 ```php
 <?php
 
 namespace YourCompanyName\YourPluginName;
 
 class My_Service {
+
+    private $my_component;
 
     public function __construct() {
         $this->my_component = new \MyCompanyNameSpace\My_Component\My_Component();
