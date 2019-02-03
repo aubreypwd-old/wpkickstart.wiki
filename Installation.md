@@ -27,3 +27,7 @@ _________________
 ## Via cloning the repo
 
 If you clone the repository, you can still run `wp kickstart build` but you will first need to run `composer install` and you will need to manually remove `.git*` files, etc.
+
+# Local by Flywheel Users
+
+Just do everything _after_ you SSH into your site's container by right-clicking on the site name and choosing "Open Site SSH".
