@@ -1,10 +1,10 @@
-# What is a Component?
+# What is a component?
 
 A component is _not_ a feature of your project but _is_ a tool that your feature(s) uses. In fact it may be a tool that many features on many plugins use over and over such as our [cli](https://github.com/aubreypwd/wpkickstart/components/cli/class-cli.php) component which I've personally used in many projects where we build a CLI command.
 
 Note that the `cli` component is used by the [replace-cli](https://github.com/aubreypwd/wpkickstart/services/replace-cli/class-replace-cli.php) [service](https://github.com/aubreypwd/wpkickstart/wiki/Services) as are many of the other [components](https://github.com/aubreypwd/wpkickstart/components).
 
-# Creating a Component
+# Creating a component
 
 All components start off with a folder in the `components/` directory, e.g. `my-component/`. You then create a `class-my-component.php` ([see autoloading](https://github.com/aubreypwd/wpkickstart/wiki/Autoloading)) file that has a class in it like:
 
