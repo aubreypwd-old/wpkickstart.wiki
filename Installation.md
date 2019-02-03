@@ -10,7 +10,11 @@ Lastly, you'll want to run:
 wp kickstart build
 ```
 
-This will prompt you for some information, and once supplied, will re-build wpkickstart for use as your plugin.
+This will prompt you for some information, and once supplied, will re-build wpkickstart for use as your plugin, you may end up running something like:
+
+```bash
+wp kickstart build --author="Martha Stewart" --name="Cooking with Snoop Dogg" --company="Martha Stewart LLC" --website="http://martha.com" --description="Cooking for shizzle."
+```
 
 ## Via cloning the repo
 
