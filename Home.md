@@ -36,7 +36,21 @@ wpkickstart simply gives you a good place to _start_ building a plugin with tool
 
 If you want generated code, go reuse a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) if you need to, that's as close to a generator as we're ever going to get.
 
-_______________
+## Guiding Principles
+
+### Communication with other objects in your plugin should be easy
+
+If one object wants to talk to another object, you shouldn't have to pass objects around. wpkickstart does this easily with `app()`.
+
+### We should _never_ generate code for you, _you_ want to write unique code, go have fun!
+
+We are not a generator. Read the above _Why_.
+
+### Help them stay organized, but let them do what they want!
+
+Though I built this with a style for organization in mind, just so that is another decision you don't have to make, the organization is simple: You have [services](https://github.com/aubreypwd/wpkickstart/wiki/Services) and [components](https://github.com/aubreypwd/wpkickstart/wiki/Components), that's it! Beyond that you organize your code the way you want! 
+
+__________________
 
 ## To Use
 
