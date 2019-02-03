@@ -48,7 +48,7 @@ If one object wants to talk to another object, you shouldn't have to pass object
 
 ### We should _never_ generate code for you, _you_ want to write unique code, go have fun!
 
-We are not a generator. Read the above _Why_.
+We are not a generator. Read the above [_why_](https://github.com/aubreypwd/wpkickstart/wiki#did-too-much-wpkickstart-is-not-a-generator).
 
 ### Help them stay organized, but let them do what they want!
 
