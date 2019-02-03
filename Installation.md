@@ -1,1 +1,19 @@
-Going to populate later.
+First you'll want to install wpkickstart using `wp`:
+
+```bash
+wp plugin install <url to .zip in release>`
+```
+
+Next, you'll want to activate the plugin:
+
+```bash
+wp plugin activate wpkickstart
+```
+
+Lastly, you'll want to run:
+
+```bash
+wp kickstart build
+```
+
+This will prompt you for some information, and once supplied, will re-build wpkickstart for use as your plugin.
