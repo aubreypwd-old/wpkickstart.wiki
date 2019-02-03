@@ -1,3 +1,7 @@
+
+[Installation & Use &rarr;](https://github.com/aubreypwd/wpkickstart/wiki/Installation)
+____________
+
 # Why
 
 wpkickstart was created out of my own personal problems using [https://github.com/WebDevStudios/generator-plugin-wp](WebDevStudios/generator-plugin-wp). 
@@ -55,15 +59,3 @@ Though I built this with a style for organization in mind, just so that is anoth
 ### Be modern, but support the novice
 
 I had attempted to re-work wpkickstart to be organized using modern OOP structures. But, I found that early 2013 me (the novice) probably could not have used it if it were. The one thing I _did_ like about the plugin generator was that it had a low barrier to entry and so wpkickstart is organized in a way that has a low barrier to entry (liberal), but also keeps in mind more modern OOP structures (modern). wpkickstart actually leans a bit more on the liberal side as anyone who wants to code in this framework, should be able to easily.
-
-__________________
-
-## To Use
-
-- Clone down in the `plugins/` directory
-- Activate the plugin
-- Run `wp kickstart help` to find out how to set it up for your use
-- Once `wp kickstart` is done you will have a scaffolded plugin boilerplate ready to build on
-- Start coding your plugin
-
-_Note, the `wp kickstart` step is required as it gets rid of cruft you would otherwise have to do yourself._
