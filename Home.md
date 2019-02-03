@@ -26,7 +26,7 @@ This way when you want to reuse a component or a service _(components are more l
 
 wpkickstart features a cool `app()` function that lets you talk to other parts of your plugin. The way the plugin generator did that was through passing a `$plugin` variable around and it was hard to keep track of. `$app` (our variable) can be called anytime using a helpful `app()` function that is namespaced as well.
 
-### Did too much
+### Did too much (wpkickstart is _not_ a generator)
 
 I often found myself (and others) rarely using the generators. Maybe to get a fraction of the code it generated, but often (on client projects) code is still written differently project to project. I also rely on snippets for this anyways as they are tailored more for use than the generator. 
 
