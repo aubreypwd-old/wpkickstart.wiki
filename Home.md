@@ -48,7 +48,13 @@ We are not a generator. Read the above _Why_.
 
 ### Help them stay organized, but let them do what they want!
 
-Though I built this with a style for organization in mind, just so that is another decision you don't have to make, the organization is simple: You have [services](https://github.com/aubreypwd/wpkickstart/wiki/Services) and [components](https://github.com/aubreypwd/wpkickstart/wiki/Components), that's it! Beyond that you organize your code the way you want! 
+Though I built this with a style for organization in mind, just so that is another decision you don't have to make, the organization is simple: You have [services](https://github.com/aubreypwd/wpkickstart/wiki/Services) and [components](https://github.com/aubreypwd/wpkickstart/wiki/Components), that's it! Beyond that you organize your code the way you want!
+
+### Always adhere to WP Coding Standards
+
+### Be modern, but support the novice
+
+I had attempted to re-work wpkickstart to be organized using modern OOP structures. But, I found that early 2013 me (the novice) probably could not have used it if it were. The one thing I _did_ like about the plugin generator was that it had a low barrier to entry and so wpkickstart is organized in a way that has a low barrier to entry (liberal), but also keeps in mind more modern OOP structures (modern). wpkickstart actually leans a bit more on the liberal side as anyone who wants to code in this framework, should be able to easily.
 
 __________________
 
