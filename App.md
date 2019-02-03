@@ -11,9 +11,7 @@ Let's say you have two services:
 ```php
 <?php
 
-namespace CompanyNamespace\ProjectNamespace\Service;
-
-use function \CompanyNamespace\ProjectNamespace\app;
+namespace CompanyNamespace\ProjectNamespace;
 
 class Service_One {
 	public function get_content() {
@@ -25,9 +23,7 @@ class Service_One {
 ```php
 <?php
 
-namespace CompanyNamespace\ProjectNamespace\Service;
-
-use function \CompanyNamespace\ProjectNamespace\app;
+namespace CompanyNamespace\ProjectNamespace;
 
 class Service_Two {
 	public function hooks() {
@@ -47,8 +43,8 @@ class Service_Two {
 And you attach them in `attach_services` method of `app/class-app.php` like so:
 
 ```php
-$service_one = new Service\Service_One();
-$service_two = new Service\Service_Two();
+$service_one = new Service_One();
+$service_two = new Service_Two();
 ```
 
 As you can see in `Service_Two` it is actually calling something from `Service_One` via:
