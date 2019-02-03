@@ -47,7 +47,7 @@ class My_Service {
     }
 
     public function run() {
-        ...
+        $value = $this->my_component->get_value();
     }
 }
 ```
