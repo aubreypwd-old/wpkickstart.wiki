@@ -7,7 +7,7 @@ Just make a folder in `services/` like `services/my-service` and add a `class-my
 ```php
 <?php
 
-namespace YourCompanyName\YourPluginName\Service;
+namespace YourCompanyName\YourPluginName;
 
 class My_Service {
 
@@ -22,7 +22,7 @@ class My_Service {
 Now go find [class-app.php](http://github.com/aubreypwd/wpkickstart/app/class-app.php) and find `attach_services` method and add e.g. the following:
 
 ```php
-$this->my_service = new Service\Example_Service();
+$this->my_service = new Example_Service();
 ```
 
 This will attach the service to your `app()` and you can access it with `app()->my_service` from other services loaded this same way. All your services can talk to each other this way and it's not wrong to build dependencies between your services this way but it is suggested to keep dependencies to a minimum.
