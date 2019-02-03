@@ -1,3 +1,43 @@
+## Why
+
+wpkickstart was created out of my own personal problems using [https://github.com/WebDevStudios/generator-plugin-wp](WebDevStudios/generator-plugin-wp). 
+
+Things I didn't like about it, and what I did in wpkickstart to do a better job:
+
+### Code Generation
+
+I don't like generators because it makes code in structures I might not want to use, so wpkickstart does not generate code for you. Want to do that, build a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) and use it over and over again if you wish. 
+
+It also created code I might not use. Maybe I needed 10% of it and it took lots of extra time to delete what I didn't need.
+
+### Lacked Namespacing
+
+Prefixing things is a thing of the past now that we can use Namespacing going forward. wpkickstart offers easy Namespacing.
+
+### Javascript, CSS, & Mobility Lacking
+
+Since it put all the CSS and Javascript in an `assets/` folder (not to mention also built it into minified files for you) _away_ from your classes, when I wanted to reuse code I often had to connect a lot of dots to find code that went with the class(es) like Javascript, CSS, dependencies, etc which was time consuming.
+
+wpkickstart groups like-code into folders. When you make a new class(es) that do a thing as either a [service](https://github.com/aubreypwd/wpkickstart/wiki/Services) or a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) you _should_ put all the Javascript, CSS, and dependencies in _that_ folder with it.
+
+This way when you want to reuse a component or a service _(components are more likely)_ all you have to do is move it's folder around and all the things come with it. The plugin generator lacked this ability.
+
+### How things talked to each other was bad
+
+wpkickstart features a cool `app()` function that lets you talk to other parts of your plugin. The way the plugin generator did that was through passing a `$plugin` variable around and it was hard to keep track of. `$app` (our variable) can be called anytime using a helpful `app()` function that is namespaced as well.
+
+### Did too much
+
+I often found myself (and others) rarely using the generators. Maybe to get a fraction of the code it generated, but often (on client projects) code is still written differently project to project. I also rely on snippets for this anyways as they are tailored more for use than the generator. 
+
+I wanted to actually _build_ my code and found when I did that I ended up with higher quality code than the generator gave me. It made lots of assumptions that, if you didn't catch it, could end you up with e.g. a security hole, like leaving a CPT public, etc.
+
+wpkickstart simply gives you a good place to _start_ building a plugin with tools and code that you don't have to write. But it also doesn't do anything else. You decide _how_ you want to build something, this _isn't a generator_ all it does it offer up an easy framework to work in so you don't have to do that over and over. 
+
+If you want generated code, go reuse a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) if you need to, that's as close to a generator as we're ever going to get.
+
+_______________
+
 ## To Use
 
 - Clone down in the `plugins/` directory
