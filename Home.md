@@ -8,12 +8,6 @@ wpkickstart was created out of my own personal problems using [https://github.co
 
 Things I didn't like about it, and what I did in wpkickstart to do a better job:
 
-### Code Generation
-
-I don't like generators because it makes code in structures I might not want to use, so wpkickstart does not generate code for you. Want to do that, build a [component](https://github.com/aubreypwd/wpkickstart/wiki/Components) and use it over and over again if you wish. 
-
-It also created code I might not use. Maybe I needed 10% of it and it took lots of extra time to delete what I didn't need.
-
 ### Lacked Namespacing
 
 Prefixing things is a thing of the past now that we can use Namespacing going forward. wpkickstart offers easy Namespacing.
